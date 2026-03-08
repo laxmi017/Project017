@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart College Attendance & Guardian Notification System - Login</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+               background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+               min-height: 100vh; display: flex; justify-content: center; align-items: center; }
+        .login-container { width: 100%; max-width: 450px; padding: 20px; }
+        .header { text-align: center; margin-bottom: 30px; color: white; }
+        .header h1 { font-size: 24px; margin-bottom: 5px; }
+        .header p { font-size: 14px; opacity: 0.9; }
+        .login-box { background: white; padding: 40px; border-radius: 10px; 
+                     box-shadow: 0 10px 25px rgba(0,0,0,0.2); }
+        .login-box h2 { text-align: center; color: #333; margin-bottom: 30px; font-size: 22px; }
+        .form-group { margin: 20px 0; }
+        label { display: block; margin-bottom: 8px; color: #555; font-weight: 600; font-size: 14px; }
+        input[type="text"], input[type="email"], input[type="password"], select { 
+            width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; 
+            font-size: 14px; transition: border-color 0.3s; 
+        }
+        input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, select:focus { 
+            outline: none; border-color: #667eea; box-shadow: 0 0 5px rgba(102, 126, 234, 0.2);
+        }
+        select { cursor: pointer; }
+        button { width: 100%; padding: 12px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+                 color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: 600; 
+                 font-size: 16px; margin-top: 10px; transition: transform 0.2s; }
+        button:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3); }
+        .error { color: #d9534f; margin-bottom: 15px; padding: 12px; 
+                 background: #f2dede; border-radius: 5px; border-left: 4px solid #d9534f; 
+                 font-size: 14px; }
+        .forgot-password { text-align: center; margin-top: 15px; }
+        .forgot-password a { color: #667eea; text-decoration: none; font-size: 14px; }
+        .forgot-password a:hover { text-decoration: underline; }
+        .demo-credentials { margin-top: 25px; padding: 15px; background: #e8f4f8; 
+                           border-radius: 5px; border-left: 4px solid #0099cc; font-size: 13px; }
+        .demo-credentials strong { display: block; margin-bottom: 8px; color: #0099cc; }
+        .demo-item { margin: 5px 0; color: #333; }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="header">
+            <h1>🎓 Smart Attendance System</h1>
+            <p>Smart College Attendance & Guardian Notification System</p>
+        </div>
+        <div class="login-box">
+            <h2>Login to Your Account</h2>
+            {% if error %}
+            <div class="error">{{ error }}</div>
+            {% endif %}
+            <form method="POST">
+                <div class="form-group">
+                    <label for="username">Username or Email:</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username or email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <div class="form-group">
+                    <label for="role">User Role:</label>
+                    <select id="role" name="role" required>
+                        <option value="">-- Select Role --</option>
+                        <option value="Admin">Admin</option>
+                        <option value="Teacher">Teacher</option>
+                        <option value="Staff">Staff</option>
+                    </select>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+            <div class="forgot-password">
+                <a href="#">Forgot Password?</a>
+            </div>
+            <div class="demo-credentials">
+                <strong>Demo Credentials:</strong>
+                <div class="demo-item"><strong>Admin:</strong> username: admin | password: password123</div>
+                <div class="demo-item"><strong>Teacher:</strong> username: teacher1 | password: teacher123</div>
+                <div class="demo-item"><strong>Staff:</strong> username: staff1 | password: staff123</div>
+                <div class="demo-item"><strong>Admin Email:</strong> admin@college.edu | password: password123</div>
+                <div class="demo-item"><strong>Teacher Email:</strong> teacher@college.edu | password: teacher123</div>
+                <div class="demo-item"><strong>Staff Email:</strong> staff@college.edu | password: staff123</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

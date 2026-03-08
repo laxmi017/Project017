@@ -1,0 +1,11 @@
+student_id,name,date,time,status
+S001,John Doe,2024-01-15,08:30:00,Present
+S002,Jane Smith,2024-01-15,08:35:00,Present
+S003,Mike Johnson,2024-01-15,08:40:00,Absent
+S004,Sarah Williams,2024-01-15,08:45:00,Late
+S005,Tom Brown,2024-01-15,08:50:00,Present
+S006,Emily Davis,2024-01-15,08:55:00,Present
+S007,Chris Wilson,2024-01-15,09:00:00,Absent
+S008,Jessica Taylor,2024-01-15,09:05:00,Late
+S009,David Anderson,2024-01-15,09:10:00,Present
+S010,Amy Martinez,2024-01-15,09:15:00,Present
