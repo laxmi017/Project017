@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart College Attendance & Guardian Notification System
 
 A Flask-based web application for managing college attendance and sending notifications to guardians.
@@ -98,3 +99,7 @@ The application follows a modular Flask architecture:
 - **Chart.js**: Data visualization
 - **CSS Grid/Flexbox**: Responsive layout
 - **Python**: Backend logic
+=======
+# Project-
+This will be the introductory project in python 
+>>>>>>> d14bed8e493645d83e67474efcd8a36fa27ce561
